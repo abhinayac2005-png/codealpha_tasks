@@ -1,0 +1,31 @@
+body {
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background-color: #333;
+  padding: 30px;
+  border-radius: 15px;
+  width: 380px;   /* increased size */
+}
+
+#display {
+  width: 100%;
+  height: 70px;     /* bigger display */
+  font-size: 32px;  /* bigger text */
+  text-align: right;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;   /* more space bet*
